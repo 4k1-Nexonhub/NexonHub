@@ -1,0 +1,1 @@
+"""NOVA AI Discord bot."""
